@@ -1,0 +1,6 @@
+comentarios.json
+comentarios.json.bak
+PEDIDOS.md
+videos/*
+!videos/.gitkeep
+__pycache__/
